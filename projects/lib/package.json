@@ -1,6 +1,6 @@
 {
   "name": "countries-map",
-  "version": "4.14.0",
+  "version": "4.15.0",
   "description": "World countries datamaps component for Angular",
   "license": "MIT",
   "author": "Jago MF <jago@lunadevel.com>",
@@ -25,7 +25,7 @@
     "@angular/core": ">=18.0.0"
   },
   "dependencies": {
-    "@jagomf/countrieslist": "^4.1.0",
+    "@jagomf/countrieslist": "^5.0.0",
     "tslib": "^2.6.2"
   }
 }
