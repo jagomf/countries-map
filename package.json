@@ -42,5 +42,11 @@
     "svgo": "^4.1.0",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.73.0"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    }
   }
 }
